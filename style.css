@@ -354,8 +354,8 @@ body {
 }
 
 .nav-circle img {
-  width: 10px;
-  height: 10px;
+  width: 20px;
+  height: 20px;
   object-fit: contain;
 }
  /* ++++++++++++++++++++++++++++++++++++++++
@@ -492,4 +492,148 @@ body {
   padding: 15px 34px;
   border-radius: 100px;
   box-shadow: 0 12px 24px rgba(139, 172, 62, 0.28);
+}
+/* +++++++++++++++++++++++++++++++++++++++ */
+/* Footer */
+.footer-section {
+  padding-bottom: 40px;
+  margin-top: 100px;
+  
+}
+
+.footer-box {
+  background-color: #F9FCF5;
+  border-radius: 20px;
+  padding: 64px 56px 56px;
+  
+  
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.footer-col-info {
+  width: 32%;
+}
+
+.footer-logo {
+  height: 44px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.footer-address {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #757575;
+  margin-bottom: 24px;
+}
+
+.footer-social-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.footer-social-img {
+  height: 36px;
+  display: block;
+}
+
+.footer-cursor {
+  position: absolute;
+  left: 10px;
+  bottom: -10px;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.footer-col {
+  width: 16%;
+}
+
+.footer-col-news {
+  width: 28%;
+}
+
+.footer-heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 22px;
+}
+
+.footer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-link {
+  font-size: 14px;
+  color: #757575;
+}
+
+.footer-news-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #757575;
+  margin-bottom: 18px;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  overflow: hidden;
+  margin-bottom: 20px;
+  height: 40px;
+}
+
+.newsletter-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  font-size: 13px;
+  color: #333333;
+  background-color: transparent;
+}
+
+.newsletter-input::placeholder {
+  color: #9E9E9E;
+}
+
+.newsletter-btn {
+  background-color: #8BAC3E;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  height: 100%;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+.footer-contact-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
 }
