@@ -637,3 +637,223 @@ body {
   height: 16px;
   object-fit: contain;
 }
+.men{
+    display: none;
+}
+.mobile-bottom-bar{
+    display: none;
+}
+/* +++++++++++++++++++++++++ */
+
+
+@media (max-width: 600px) {
+  body {
+    padding-bottom: 72px;
+    overflow-x: hidden;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+
+  /* Header на мобилке */
+  .menu,
+  .btn-login {
+    display: none;
+  }
+
+  .logo img {
+    height: 36px;
+  }
+
+  .btn-green {
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+
+  /* Hero: текст и тарелка сверху, описание и кнопки ниже */
+  .hero-wrapper {
+    padding-bottom: 36px;
+  }
+
+  .hero {
+    padding-top: 16px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .hero-left {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-left h1 {
+    font-size: 38px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  .hero-left p {
+    order: 3;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 24px;
+    margin-bottom: 20px;
+    max-width: 100%;
+  }
+
+  .hero-actions {
+    order: 4;
+  }
+
+  .hero-right {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .plate-circle {
+    width: 250px;
+    height: 250px;
+  }
+
+  .plate-img {
+    width: 205px;
+    height: 205px;
+  }
+
+  .food-card {
+    bottom: -14px;
+    left: 50%;
+    transform: translateX(-18%);
+    width: 230px;
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .food-card-thumb {
+    width: 42px;
+    height: 42px;
+  }
+
+  .food-card-title {
+    font-size: 12px;
+  }
+
+  .food-card-sub {
+    font-size: 11px;
+  }
+
+  /* Category на мобилке */
+  .category-section {
+    padding: 36px 0 32px;
+    overflow: visible;
+  }
+
+  .category-header h2,
+  .category-subtitle {
+    font-size: 24px;
+  }
+
+  .category-cards {
+    overflow-x: auto;
+    gap: 14px;
+    padding-bottom: 6px;
+  }
+
+  .category-card {
+    min-width: 130px;
+    flex: 0 0 auto;
+    padding: 20px 12px 18px;
+  }
+
+  .category-card-last {
+    min-width: 90px;
+  }
+
+  .category-nav {
+    display: none;
+  }
+
+  /* Trending на мобилке */
+  .trending-section {
+    padding: 30px 0 40px;
+  }
+
+  .trending-header h2,
+  .trending-subtitle {
+    font-size: 24px;
+  }
+  .trending-cards-second {
+    display: none;
+  }
+
+  .trending-cards{
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 0;
+  }
+
+  .trending-card {
+    width: 100%;
+    padding: 22px 20px;
+  }
+
+  .trending-cursor {
+    display: none;
+  }
+
+  .trending-all-wrap {
+    margin-top: 28px;
+  }
+
+  /* Footer на мобилке */
+  .footer-box {
+   display: none;
+  }
+
+
+  /* Нижняя панель навигации */
+  .mobile-bottom-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 62px;
+    background-color: #FFFFFF;
+    border-top: 1px solid #EFEFEF;
+    z-index: 20;
+  }
+
+  .mobile-bar-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .mobile-bar-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: 18px;
+  }
+
+  .mobile-bar-line {
+    height: 1.5px;
+    background-color: #757575;
+    width: 100%;
+  }
+
+  .mobile-bar-label {
+    font-size: 11px;
+    color: #757575;
+  }
+}
