@@ -724,6 +724,7 @@ body {
   .plate-img {
     width: 205px;
     height: 205px;
+    margin-left: 20px;
   }
 
   .food-card {
