@@ -220,3 +220,141 @@ body {
   height: 12px;
   display: block;
 }
+/* ++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++ */
+/* +++++++++++++++++++++++++++++++++++++++ */
+/* Browser Our Category */
+.category-section {
+  padding: 70px 0 60px;
+}
+
+.category-header {
+  margin-bottom: 42px;
+}
+
+.category-header h2 {
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+.category-subtitle {
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #8BAC3E;
+}
+
+/* Ряд карточек */
+.category-cards {
+  display: flex;
+  gap: 20px;
+
+  padding-bottom: 10px;
+}
+
+.category-card {
+  position: relative;
+  min-width: 220px;
+  flex: 1;
+  border-radius: 8px;
+  padding: 28px 16px 24px;
+  text-align: center;
+  background-color: #F0FEEB;
+}
+
+/* Индивидуальные фоны карточек */
+.card-cupcake {
+  background-color: #F0FEEB;
+}
+
+.card-pizza {
+  background-color: #E6F3F5;
+  background-image:
+    linear-gradient(rgba(230, 243, 245, 0.92), rgba(230, 243, 245, 0.92)),
+    url("Mask\ Group\ \(9\).png");
+  background-size: cover;
+  background-position: center;
+  
+}
+
+.card-kebab {
+  background-color: #EAEEFA;
+}
+
+.card-salmon {
+  background-color: #F9EEF5;
+}
+
+.card-doughnut {
+  background-color: #F3F7D9;
+}
+
+.category-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 18px;
+}
+
+.category-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 4px;
+}
+
+.category-count {
+  font-size: 14px;
+  color: #333333;
+}
+
+.card-cursor {
+  position: absolute;
+  right: 14px;
+  bottom: 34px;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* Кнопки PREV и NEXT */
+.category-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #8BAC3E;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 8px 16px 8px 10px;
+  border-radius: 100px;
+}
+
+.nav-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-circle img {
+  width: 10px;
+  height: 10px;
+  object-fit: contain;
+}
