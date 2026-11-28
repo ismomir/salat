@@ -358,3 +358,82 @@ body {
   height: 10px;
   object-fit: contain;
 }
+ /* ++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++ */
+/* +++++++++++++++++++++++++++++++++++++++ --> */
+/* Browser Our Trending */
+.trending-section {
+  padding: 50px 0 70px;
+}
+
+.trending-header {
+  margin-bottom: 36px;
+}
+
+.trending-header h2 {
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+.trending-subtitle {
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #8BAC3E;
+}
+
+.trending-cards {
+  display: flex;
+  gap: 24px;
+}
+
+.trending-card {
+  flex: 1;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.04);
+}
+
+.trend-pizza {
+  background-color: #EBF7F9;
+}
+
+.trend-kebab {
+  background-color: #ECEFFC;
+}
+
+.trend-salmon {
+  background-color: #F9EEF5;
+}
+
+.trending-img {
+  width: 118px;
+  height: 118px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.trending-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 6px;
+}
+
+.trending-category {
+  font-size: 16px;
+  font-weight: 600;
+  color: #8BAC3E;
+  margin-bottom: 14px;
+}
+
+.trending-stars {
+  height: 14px;
+  display: block;
+}
