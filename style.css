@@ -365,6 +365,10 @@ body {
 /* Browser Our Trending */
 .trending-section {
   padding: 50px 0 70px;
+    margin-top: 24px;
+  max-width: 1200px;
+  margin: auto;
+
 }
 
 .trending-header {
@@ -436,4 +440,56 @@ body {
 .trending-stars {
   height: 14px;
   display: block;
+}
+/* ++++++++++++++++++++++++++++++++++ */
+.trending-cards-second {
+  margin-top: 24px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.trending-card {
+  position: relative;
+}
+
+.trend-cupcake {
+  background-color: #F0FEEB;
+}
+
+.trend-doughnut {
+  background-color: #F3F7D9;
+}
+
+.trend-doughnut-pattern {
+  background-color: #F3F7D9;
+  background-image:
+    linear-gradient(rgba(243, 247, 217, 0.88), rgba(243, 247, 217, 0.88)),
+    url("Mask Group (9).jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.trending-cursor {
+  position: absolute;
+  right: 112px;
+  bottom: 24px;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.trending-all-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 52px;
+}
+
+.btn-all-receipt {
+  background-color: #8BAC3E;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 15px 34px;
+  border-radius: 100px;
+  box-shadow: 0 12px 24px rgba(139, 172, 62, 0.28);
 }
